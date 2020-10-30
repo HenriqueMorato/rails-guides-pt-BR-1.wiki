@@ -1,4 +1,23 @@
-⚠️ Esta página é gerada automaticamente a cada push na master
+##### :warning: Esta página é gerada automaticamente a cada merge na branch principal
+
+### Time do Guia Rails
+
+- [akaninja](https://github.com/akaninja)
+- [Auralcat](https://github.com/Auralcat)
+- [erikacamposdesign](https://github.com/erikacamposdesign)
+- [HenriqueMorato](https://github.com/HenriqueMorato)
+- [joaorsalmeida](https://github.com/joaorsalmeida)
+- [tkusuki](https://github.com/tkusuki)
+
+#### Participe conosco
+
+Estamos sempre precisando de pessoas para revisar traduções, gerenciar issues e páginas,
+e outras ações do dia a dia. Quer ajudar? Fale conosco!
+
+### Contribuições :rocket:
+
+As pessoas que fazem esse projeto acontecer :clap:
+
 | | Nome de Usuário | N.º de Contribuições
 |:------------- |:-------------|:-----|
 |#1|[HenriqueMorato](https://github.com/HenriqueMorato)|[34](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:HenriqueMorato)
@@ -22,18 +41,18 @@
 |#12|[akaninja](https://github.com/akaninja)|[4](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:akaninja)
 |#12|[L-Ghost](https://github.com/L-Ghost)|[4](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:L-Ghost)
 |#12|[IngridRodrigues15](https://github.com/IngridRodrigues15)|[4](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:IngridRodrigues15)
-|#22|[weslleyluiz](https://github.com/weslleyluiz)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:weslleyluiz)
-|#22|[tomascco](https://github.com/tomascco)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:tomascco)
-|#22|[rodrigomanhaes](https://github.com/rodrigomanhaes)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:rodrigomanhaes)
-|#22|[oliveira-matheus](https://github.com/oliveira-matheus)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:oliveira-matheus)
-|#22|[marcelakopko](https://github.com/marcelakopko)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:marcelakopko)
-|#22|[kamylaaragao](https://github.com/kamylaaragao)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:kamylaaragao)
-|#22|[joaorsalmeida](https://github.com/joaorsalmeida)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:joaorsalmeida)
-|#22|[izzysalles](https://github.com/izzysalles)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:izzysalles)
-|#22|[fhmurakami](https://github.com/fhmurakami)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:fhmurakami)
-|#22|[StarLapse9029](https://github.com/StarLapse9029)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:StarLapse9029)
-|#22|[DanielYuki](https://github.com/DanielYuki)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:DanielYuki)
-|#22|[AllanSiqueira](https://github.com/AllanSiqueira)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:AllanSiqueira)
+|#12|[AllanSiqueira](https://github.com/AllanSiqueira)|[4](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:AllanSiqueira)
+|#23|[weslleyluiz](https://github.com/weslleyluiz)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:weslleyluiz)
+|#23|[tomascco](https://github.com/tomascco)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:tomascco)
+|#23|[rodrigomanhaes](https://github.com/rodrigomanhaes)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:rodrigomanhaes)
+|#23|[oliveira-matheus](https://github.com/oliveira-matheus)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:oliveira-matheus)
+|#23|[marcelakopko](https://github.com/marcelakopko)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:marcelakopko)
+|#23|[kamylaaragao](https://github.com/kamylaaragao)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:kamylaaragao)
+|#23|[joaorsalmeida](https://github.com/joaorsalmeida)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:joaorsalmeida)
+|#23|[izzysalles](https://github.com/izzysalles)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:izzysalles)
+|#23|[fhmurakami](https://github.com/fhmurakami)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:fhmurakami)
+|#23|[StarLapse9029](https://github.com/StarLapse9029)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:StarLapse9029)
+|#23|[DanielYuki](https://github.com/DanielYuki)|[3](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:DanielYuki)
 |#34|[rohan-techfreak](https://github.com/rohan-techfreak)|[2](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:rohan-techfreak)
 |#34|[mtayllan](https://github.com/mtayllan)|[2](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:mtayllan)
 |#34|[marcospedro97](https://github.com/marcospedro97)|[2](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:marcospedro97)
