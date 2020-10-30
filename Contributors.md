@@ -1,3 +1,4 @@
+⚠️ Esta página é gerada automaticamente a cada push na master
 | | Nome de Usuário | N.º de Contribuições
 |:------------- |:-------------|:-----|
 |#1|[HenriqueMorato](https://github.com/HenriqueMorato)|[34](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:HenriqueMorato)
