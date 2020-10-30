@@ -1,4 +1,4 @@
 # Colaboradores
 
-| | Usuário | N.º de Contribuições
+| | Nome de Usuário | N.º de Contribuições
 |:------------- |:-------------|:-----|
